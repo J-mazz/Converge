@@ -1,0 +1,11 @@
+# Phase 7 training deps (router.onnx export)
+# Target interpreter: Python 3.13 (or 3.12).
+
+numpy
+scikit-learn
+skl2onnx
+onnx
+onnxruntime
+
+# Provides a Ninja binary via pip; useful for CMake module builds without apt.
+ninja

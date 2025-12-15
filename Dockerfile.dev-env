@@ -1,0 +1,17 @@
+FROM ubuntu:24.04
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    ca-certificates \
+    git \
+    cmake \
+    ninja-build \
+    clang-17 \
+    build-essential \
+    && rm -rf /var/lib/apt/lists/*
+
+# Optional packages (uncomment if you want system deps instead of FetchContent):
+# libonnxruntime-dev googletest
+
+WORKDIR /workspace

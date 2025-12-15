@@ -1,0 +1,106 @@
+# ==============================
+# Build outputs (C/C++/CMake)
+# ==============================
+build/
+**/build/
+cmake-build-*/
+out/
+bin/
+lib/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+
+# Ninja
+.ninja_deps
+.ninja_log
+ninja.deps
+ninja.log
+
+# Make
+Makefile
+
+# Static/shared libraries and objects
+*.o
+*.obj
+*.lo
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.pdb
+*.dSYM/
+
+# ==============================
+# Tooling / caches
+# ==============================
+.cache/
+.clangd/
+.clang-tidy-cache/
+.cmake/
+.mcp-index/
+
+# ==============================
+# Python
+# ==============================
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==============================
+# IDE / editors
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.user
+*.user.*
+*.sln
+*.vcxproj*
+
+# ==============================
+# OS
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Secrets
+# ==============================
+.env
+
+# ==============================
+# Android / Gradle / NDK
+# ==============================
+android/.gradle/
+android/**/build/
+android/**/.cxx/
+android/**/.externalNativeBuild/
+android/**/local.properties
+android/**/*.iml
+
+# ==============================
+# iOS / Xcode
+# ==============================
+ios/**/DerivedData/
+ios/**/build/
+ios/**/*.xcworkspace/xcuserdata/
+ios/**/*.xcodeproj/xcuserdata/
+ios/**/*.xcodeproj/project.xcworkspace/
+ios/**/*.xcuserstate

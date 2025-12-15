@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>TechCrunch</title>
+    <item>
+      <title>AI chips are getting faster</title>
+      <link>https://example.com/ai-chips</link>
+      <description><![CDATA[<p>New <b>accelerators</b> are here.<br/>Read more.</p>]]></description>
+      <pubDate>Mon, 15 Dec 2025 10:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Robotics roundup</title>
+      <link>https://example.com/robotics</link>
+      <description><![CDATA[<div>Robots everywhere &amp; testing malformed <br <p> tags</div>]]></description>
+    </item>
+  </channel>
+</rss>
